@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these leaders or the generator, please cite them."
+title: "Countdown leaders with a 2-pop"
+type: software
+version: 1.0.0
+date-released: 2026-11-13
+license: MIT
+repository-code: "https://github.com/skeca/countdown-leader"
+authors:
+  - family-names: "Keča"
+    given-names: "Srđan"
+keywords: [countdown leader, 2-pop, ProRes, film, video, sync]
+# doi: add the Zenodo DOI once the v1.0.0 release is archived (see ROADMAP.md)
