@@ -3,7 +3,7 @@
 ## Unreleased — 2026-12-01
 
 Repository tidy; no change to the leaders or the release.
-- Added `AGENTS.md`, `ROADMAP.md`, `MEDIA.md`, `CLEARANCES.csv`, `CITATION.cff`, `CONTRIBUTING.md`, an issue template, Dependabot, and a README scope and rights note (editorial profile, not SMPTE-conformant; original artwork).
+- Added `AGENTS.md`, `ROADMAP.md`, `MEDIA.md`, `CLEARANCES.csv`, `CITATION.cff`, `CONTRIBUTING.md`, an issue template, Dependabot, and a README scope and rights note (original artwork).
 - `pyproject.toml` with dependency ranges and a ruff config; ruff runs in CI.
 - `Makefile`: `OUT`, `DIST` and `PY` overridable; QA report goes to `$(OUT)/qa.json` instead of `/tmp`. Tests use the running interpreter.
 - Generated `out/` and `dist/` moved off the repo tree (see `MEDIA.md`).

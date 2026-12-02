@@ -59,7 +59,7 @@ To build a release zip, run `./package.sh 1.0.0`. The script also checks the fil
 
 ## Scope and rights
 
-These are editorial leaders, not a claim of conformance to SMPTE ST 55 or RP 428-6 (cinema leader). Layout follows the structure of EBU Tech 3203 with original artwork; no SMPTE or EBU artwork is reproduced. Only the fonts are third-party (below). Open work and known limits are in [ROADMAP.md](ROADMAP.md).
+Layout follows the structure of EBU Tech 3203 with original artwork; no SMPTE or EBU artwork is reproduced. Only the fonts are third-party (below). Open work and known limits are in [ROADMAP.md](ROADMAP.md).
 
 ## License
 
