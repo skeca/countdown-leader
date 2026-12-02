@@ -5,7 +5,7 @@ description = "Countdown leaders with a 2-pop: ProRes 422 HQ, BT.709, 48 kHz / 2
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"
-dependencies = ["numpy>=2.0,<3", "pillow>=10.0,<13"]
+dependencies = ["numpy>=2.0,<3", "pillow>=10.0,<14"]
 
 [tool.ruff]
 line-length = 170
