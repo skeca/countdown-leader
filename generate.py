@@ -381,7 +381,6 @@ def _render_dial_active(
     stroke_circle = max(10, R // 18)
     stroke_hand = max(8, R // 50)
     stroke_crosshair = max(4, R // 90)        # thicker, more visible
-    stroke_waiting = stroke_hand              # match hand thickness
 
     # Full-frame wedge sector.
     if sweep_phase > 1e-4:

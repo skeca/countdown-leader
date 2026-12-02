@@ -1,7 +1,7 @@
 import io
-import json
 from pathlib import Path
 import subprocess
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -21,7 +21,7 @@ class ReleaseTests(unittest.TestCase):
                             ('--pop-dbfs', '6'), ('--pop-dbfs', 'nan')]:
             with self.subTest(flag=flag, value=value), tempfile.TemporaryDirectory() as tmp:
                 out = Path(tmp) / 'invalid.mov'
-                r = subprocess.run(['.venv/bin/python', 'generate.py', '--style', 'simple',
+                r = subprocess.run([sys.executable, 'generate.py', '--style', 'simple',
                                     '--fps', '24', '--width', '320', '--height', '180',
                                     '--out', str(out), flag, value], capture_output=True)
                 self.assertNotEqual(r.returncode, 0)
@@ -115,7 +115,7 @@ class ReleaseTests(unittest.TestCase):
             self.assertTrue(any('colr' in e for e in bad['errors']))
 
     def test_readme_download_table_is_current(self):
-        r = subprocess.run(['.venv/bin/python', 'docs/download_table.py', '--check'],
+        r = subprocess.run([sys.executable, 'docs/download_table.py', '--check'],
                            capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stderr)
 

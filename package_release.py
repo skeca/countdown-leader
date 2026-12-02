@@ -72,13 +72,14 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('version', nargs='?', default=date.today().strftime('%Y%m%d'))
     p.add_argument('--root', type=Path, default=Path('out'))
+    p.add_argument('--dist', type=Path, default=Path('dist'))
     p.add_argument('--readme', type=Path, default=Path('bundle/README.txt'))
     p.add_argument('--jobs', type=int, default=2, choices=range(1, 5))
     args = p.parse_args()
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]*', args.version):
         p.error('version must be a filename-safe tag')
     try:
-        package(args.root, args.readme, Path('dist') / f'countdown-leader-{args.version}.zip', args.jobs)
+        package(args.root, args.readme, args.dist / f'countdown-leader-{args.version}.zip', args.jobs)
     except (ValueError, OSError) as exc:
         p.exit(1, f'Packaging refused: {exc}\n')
 

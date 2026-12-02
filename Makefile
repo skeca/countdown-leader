@@ -8,10 +8,13 @@
 
 .DEFAULT_GOAL := all
 
-PY := .venv/bin/python
+# Interpreter: ./.venv if present, else python3 (e.g. make PY=~/.venvs/countdown-leader/bin/python).
+PY ?= $(if $(wildcard .venv/bin/python),.venv/bin/python,python3)
+DIST ?= dist
 GEN := generate.py
 
-OUT := out
+# Override to build elsewhere, e.g. make OUT=/Volumes/WORK/COUNTDOWN-LEADER/out
+OUT ?= out
 
 STYLES := smpte simple tail
 FPSES := 2397 24 25
@@ -89,10 +92,10 @@ smoke: $(OUT)/simple/simple_hd_24.mov
 	$(PY) verify_media.py $<
 
 verify: all
-	$(PY) verify_media.py --root $(OUT) --report /tmp/countdown-leader-qa.json
+	$(PY) verify_media.py --root $(OUT) --report $(OUT)/qa.json
 
 package: all
-	./package.sh
+	PY="$(PY)" ./package.sh --root $(OUT) --dist $(DIST)
 
 test:
 	$(PY) -m unittest discover -s tests -v
