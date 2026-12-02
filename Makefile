@@ -13,7 +13,7 @@ PY ?= $(if $(wildcard .venv/bin/python),.venv/bin/python,python3)
 DIST ?= dist
 GEN := generate.py
 
-# Override to build elsewhere, e.g. make OUT=/Volumes/WORK/COUNTDOWN-LEADER/out
+# Override to build elsewhere, e.g. make OUT=/path/to/big/disk/out
 OUT ?= out
 
 STYLES := smpte simple tail
