@@ -1,0 +1,16 @@
+[project]
+name = "countdown-leader"
+version = "1.0.0"
+description = "Countdown leaders with a 2-pop: ProRes 422 HQ, BT.709, 48 kHz / 24-bit"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0,<3", "pillow>=10.0,<13"]
+
+[tool.ruff]
+line-length = 170
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F"]
+ignore = ["E701", "E702", "E741"]
