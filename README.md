@@ -57,6 +57,10 @@ To build all 90 files, run `make -j6`. Run `make test` to check the code.
 
 To build a release zip, run `./package.sh 1.0.0`. The script also checks the files in the finished archive. [docs/spec.md](docs/spec.md) describes how the leaders are generated and what the checks cover.
 
+## Scope and rights
+
+These are editorial leaders, not a claim of conformance to SMPTE ST 55 or RP 428-6 (cinema leader). Layout follows the structure of EBU Tech 3203 with original artwork; no SMPTE or EBU artwork is reproduced. Only the fonts are third-party (below). Open work and known limits are in [ROADMAP.md](ROADMAP.md).
+
 ## License
 
 The code and documentation are licensed under [MIT](LICENSE). The Big Shoulders Display and Inter fonts are licensed separately under [SIL OFL 1.1](fonts/OFL.txt). You can use the leaders however you like, with no credit required.

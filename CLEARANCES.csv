@@ -1,0 +1,4 @@
+id,item,type,source_or_owner,rights_status,licence_or_terms,release_or_contract,used_in,credit_line,restrictions,date_cleared,notes
+Big Shoulders Display (font),font,The Big Shoulders Project Authors,cleared,SIL OFL 1.1,fonts/OFL.txt,all leaders,font credit in README,none beyond OFL (no sale of the font alone),2026-11-13,
+Inter (font),font,The Inter Project Authors,cleared,SIL OFL 1.1,fonts/OFL.txt,all leaders,font credit in README,none beyond OFL (no sale of the font alone),2026-11-13,
+Leader artwork (graphics and layout),artwork,Srdan Keca,original,MIT (repo licence),,all leaders,none,"follows EBU Tech 3203 structure; no SMPTE or EBU artwork reproduced",2026-11-13,
